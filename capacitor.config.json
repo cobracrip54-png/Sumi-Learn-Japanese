@@ -1,0 +1,7 @@
+{
+  "appId": "com.sumi.studio",
+  "appName": "Sumi",
+  "webDir": "www",
+  "backgroundColor": "#05030A",
+  "android": { "allowMixedContent": false }
+}
